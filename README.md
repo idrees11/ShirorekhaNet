@@ -30,6 +30,26 @@ task using an **Encoder–Decoder CNN (EDCNN)** called **ShirorekhaNet**.
 - 1×1 output convolution → 3 classes
 - Default **96 filters per layer** (best topology from the paper's grid search)
 
+-## 📬 Request the Dataset
+
+The pixel-labeled dataset used in this paper (1,600 word images with and without
+shirorekha, in both binary and grayscale formats, derived from the ICDAR'11
+legal-amount Devanagari corpus) is **not publicly redistributable** due to the
+original dataset's license terms.
+
+To request access for **academic / research purposes**, please email:
+
+**📧 idrees11@yahoo.com**
+
+Include in your email:
+
+- Your full name and affiliation
+- Purpose of use (research / teaching / benchmark)
+- A short description of the project
+- Agreement not to redistribute the data
+
+Requests are typically answered within **5–7 working days**.
+
 ## Requirements
 
 ```bash
