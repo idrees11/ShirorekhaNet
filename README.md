@@ -4,7 +4,11 @@ PyTorch implementation of:
 
 > **Towards Accurate Identification and Removal of Shirorekha from Off-line Handwritten Devanagari word Documents**
 > Mohammad Idrees Bhat, B. Sharada, Sk. Md Obaidullah, Mohammad Imran
-> *ICFHR 2020*
+> *2020 17th International Conference on Frontiers in Handwriting Recognition (ICFHR)*
+
+📄 **Paper:** [IEEE Xplore (ICFHR 2020)](https://doi.org/10.1109/ICFHR2020.2020.00051)
+👤 **Author:** [@idrees11](https://github.com/idrees11)
+📧 **Contact:** idrees11@yahoo.com
 
 ## Overview
 
