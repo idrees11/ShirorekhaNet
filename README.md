@@ -30,7 +30,7 @@ task using an **Encoder–Decoder CNN (EDCNN)** called **ShirorekhaNet**.
 - 1×1 output convolution → 3 classes
 - Default **96 filters per layer** (best topology from the paper's grid search)
 
-**-## 📬 Request the Dataset**
+## 📬 Request the Dataset
 
 The pixel-labeled dataset used in this paper (1,600 word images with and without
 shirorekha, in both binary and grayscale formats, derived from the ICDAR'11
